@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<data>
+    <usuarios>
+        <usuario id="med1">
+            <clave>med1</clave>
+            <tipo>medico</tipo>
+        </usuario>
+        <usuario id="farm1">
+            <clave>farm1</clave>
+            <tipo>farmaceuta</tipo>
+        </usuario>
+        <usuario id="admin1">
+            <clave>admin1</clave>
+            <tipo>admin</tipo>
+        </usuario>
+    </usuarios>
+    <medicamentos>
+        <medicamento codigo="A001">
+            <nombre>Paracetamol</nombre>
+            <presentacion>500mg tabletas</presentacion>
+        </medicamento>
+        <medicamento codigo="A002">
+            <nombre>Ibuprofeno</nombre>
+            <presentacion>400mg tabletas</presentacion>
+        </medicamento>
+        <medicamento codigo="A003">
+            <nombre>Amoxicilina</nombre>
+            <presentacion>500mg cápsulas</presentacion>
+        </medicamento>
+        <medicamento codigo="A004">
+            <nombre>Famotidina</nombre>
+            <presentacion>100mg tabletas</presentacion>
+        </medicamento>
+        <medicamento codigo="A005">
+            <nombre>Dexametasona</nombre>
+            <presentacion>500mg tabletas</presentacion>
+        </medicamento>
+        <medicamento codigo="A006">
+            <nombre>Tioconazol</nombre>
+            <presentacion>300mg tabletas</presentacion>
+        </medicamento>
+    </medicamentos>
+    <medicos>
+        <medico id="med1">
+            <nombre>Dra. Laura Pérez</nombre>
+            <especialidad>Medicina General</especialidad>
+        </medico>
+        <medico id="med2">
+            <nombre>Dr. Jorge Solís</nombre>
+            <especialidad>Pediatría</especialidad>
+        </medico>
+    </medicos>
+    <pacientes>
+        <paciente id="p1">
+            <nombre>Ana Gómez</nombre>
+            <fechaNacimiento>1990-05-10</fechaNacimiento>
+            <telefono>8888-1111</telefono>
+        </paciente>
+        <paciente id="p2">
+            <nombre>Luis Rojas</nombre>
+            <fechaNacimiento>1985-03-20</fechaNacimiento>
+            <telefono>8888-2222</telefono>
+        </paciente>
+    </pacientes>
+    <farmaceutas>
+        <farmaceuta id="farm1">
+            <nombre>Carlos Mora</nombre>
+            <clave>farm1</clave>
+        </farmaceuta>
+        <farmaceuta id="farm2">
+            <nombre>María Vargas</nombre>
+            <clave>farm2</clave>
+        </farmaceuta>
+    </farmaceutas>
+    <recetas>
+        <receta id="R001">
+            <fechaConfeccion>2025-06-12</fechaConfeccion>
+            <fechaRetiro>2025-06-13</fechaRetiro>
+            <estado>lista</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A001</medicamento>
+                    <cantidad>10</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>5</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R002">
+            <fechaConfeccion>2025-07-12</fechaConfeccion>
+            <fechaRetiro>2025-07-13</fechaRetiro>
+            <estado>entregada</estado>
+            <paciente>p2</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A002</medicamento>
+                    <cantidad>15</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>7</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R003">
+            <fechaConfeccion>2025-07-12</fechaConfeccion>
+            <fechaRetiro>2025-07-13</fechaRetiro>
+            <estado>proceso</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A003</medicamento>
+                    <cantidad>8</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>4</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R004">
+            <fechaConfeccion>2025-08-12</fechaConfeccion>
+            <fechaRetiro>2025-08-13</fechaRetiro>
+            <estado>lista</estado>
+            <paciente>p2</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A004</medicamento>
+                    <cantidad>20</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>10</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R005">
+            <fechaConfeccion>2025-08-22</fechaConfeccion>
+            <fechaRetiro>2025-08-23</fechaRetiro>
+            <estado>entregada</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A005</medicamento>
+                    <cantidad>5</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>2</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R006">
+            <fechaConfeccion>2025-08-29</fechaConfeccion>
+            <fechaRetiro>2025-08-30</fechaRetiro>
+            <estado>lista</estado>
+            <paciente>p2</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A006</medicamento>
+                    <cantidad>12</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>6</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R007">
+            <fechaConfeccion>2025-09-02</fechaConfeccion>
+            <fechaRetiro>2025-09-03</fechaRetiro>
+            <estado>proceso</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A001</medicamento>
+                    <cantidad>18</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>9</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R008">
+            <fechaConfeccion>2025-09-07</fechaConfeccion>
+            <fechaRetiro>2025-09-08</fechaRetiro>
+            <estado>entregada</estado>
+            <paciente>p2</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A002</medicamento>
+                    <cantidad>7</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>3</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R009">
+            <fechaConfeccion>2025-09-10</fechaConfeccion>
+            <fechaRetiro>2025-09-11</fechaRetiro>
+            <estado>lista</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A003</medicamento>
+                    <cantidad>9</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>4</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R010">
+            <fechaConfeccion>2025-09-12</fechaConfeccion>
+            <fechaRetiro>2025-09-13</fechaRetiro>
+            <estado>confeccionada</estado>
+            <paciente>p1</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A004</medicamento>
+                    <cantidad>6</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>3</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+        <receta id="R011">
+            <fechaConfeccion>2025-09-12</fechaConfeccion>
+            <fechaRetiro>2025-09-13</fechaRetiro>
+            <estado>confeccionada</estado>
+            <paciente>p2</paciente>
+            <medicamentos>
+                <medicamentoPrescrito>
+                    <medicamento>A005</medicamento>
+                    <cantidad>8</cantidad>
+                    <indicaciones>1 c/8h</indicaciones>
+                    <duracionDias>4</duracionDias>
+                </medicamentoPrescrito>
+            </medicamentos>
+        </receta>
+    </recetas>
+</data>
